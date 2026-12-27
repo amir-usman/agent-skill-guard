@@ -1,0 +1,18 @@
+name: skill-guard
+on: [pull_request]
+jobs:
+  check-skills:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install agent-skill-guard
+        run: pip install git+https://github.com/amir-usman/agent-skill-guard
+      - name: Scan skills before they merge
+        run: |
+          for d in skills/*/; do
+            echo "== $d"
+            agent-skill-guard check "$d" --fail-on high
+          done
