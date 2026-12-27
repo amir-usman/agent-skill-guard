@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+skill-guard.config.json
+skill.lock.json
+.env
+*.zip

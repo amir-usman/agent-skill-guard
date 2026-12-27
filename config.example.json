@@ -1,0 +1,4 @@
+{
+  "known_names": ["react-best-practices", "pdf", "docx"],
+  "fail_on": "high"
+}

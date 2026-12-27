@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-skill-guard"
+version = "0.1.0"
+description = "Offline pre-install guard for AI agent skills: plain-language risk report, typosquat check and hash pin. Zero dependencies, executes nothing, downloads nothing."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Amir Usman" }]
+keywords = ["ai-agents", "agent-skills", "security", "claude-code", "codex", "cursor", "supply-chain"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[project.scripts]
+agent-skill-guard = "agent_skill_guard.cli:main"
+
+[project.urls]
+Repository = "https://github.com/amir-usman/agent-skill-guard"
+
+[tool.setuptools]
+packages = ["agent_skill_guard"]
